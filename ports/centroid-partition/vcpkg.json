@@ -1,0 +1,25 @@
+{
+  "name": "centroid-partition",
+  "version": "1.0.1",
+  "description": "SIMD-accelerated centroid clustering with the E-means algorithm",
+  "homepage": "https://github.com/ybubnov/centroid_partition",
+  "license": "BSD-3-Clause",
+  "supports": "!uwp",
+  "dependencies": [
+    {
+      "name": "highway",
+      "features": [
+        "contrib"
+      ]
+    },
+    "tbb",
+    {
+      "name": "vcpkg-cmake",
+      "host": true
+    },
+    {
+      "name": "vcpkg-cmake-config",
+      "host": true
+    }
+  ]
+}
